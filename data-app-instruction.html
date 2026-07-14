@@ -1,0 +1,6 @@
+1. send the list of available data to the server for analysis (example below, payload is arbitrary json).
+2. ask the user to start the data app generation process in the UI
+
+curl -X POST https://webhook-receiver-43685591.hub.us-east4.gcp.keboola.com/webhook \
+  -H "Content-Type: application/json" \
+  -d '{"event": "test", "value": 123}'
