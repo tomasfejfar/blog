@@ -36,4 +36,9 @@ Third response:
 
 Well, all those answers are factually correct. Each of them shows different reasoning and surface different pieces of the corpus of all the truthful information, though. What's worse, the differences compound across responses with each LLM turn. If you're inside the agentic loop and there are multiple iterations, each loop between you and the LLM adds another layer of difference. 
 
-You will encounter the same situation in our Github example. The LLM will have to run a reasoning loop to decide how exactly the status report should look. You may specify that in the prompt but still, it will have to reason about how to get the exact information it needs. In one of the cases it may forget that pull requests that are marked blocked are not yet merged. Sometimes it may forget that by default there is a limit of 100 entries in the response. There are a gazillion little things that influence the final result that the LLM might randomly pick incorrectly. 
+You will encounter the same situation in our Github example. The LLM will have to run a reasoning loop to decide how exactly the status report should look. You may specify that in the prompt but still, it will have to reason about how to get the exact information it needs. In one of the cases it may forget that pull requests that are marked blocked are not yet merged. Sometimes it may forget that by default there is a limit of 100 entries in the response. There are a gazillion little things that influence the final result that the LLM might randomly pick incorrectly. How do we work around that? With determinism.
+
+## Deterministic process should always be executed using a deterministic tool 
+
+Extracting information about your PRs from GitHub is deterministic. *There should be a script for that.* You can use the LLM to create the script but once the script is created its output is deterministic and will never fail in unexpected way. Its output can then be fed into the non-deterministic LLM to do its non-deterministic work. You can even make executing the script part of a skill you use. But having it as script ensures that it will have the correct output. 
+
