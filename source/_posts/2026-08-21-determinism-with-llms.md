@@ -11,7 +11,7 @@ Let me show you an example.
 
 > Daily status report from GitHub 
 
-You're probably thinking, "Well that's the exactly right case because the LLM reads the information from GitHub and then it summarizes it based on some priorities. It can understand the language in pull requests, so it can understand that there is an argument inside one of them, etc." And I am not arguing with that! 
+You're probably thinking, _"Well that's the exactly right case because the LLM reads the information from GitHub and then it summarizes it based on some priorities. It can understand the language in pull requests, so it can understand that there is an argument inside one of them, etc."_ And I am not arguing with that! 
 
 My argument aims at reliability and trust. 
 
